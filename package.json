@@ -11,9 +11,7 @@
     "express-handlebars": "^9.0.6"
   },
   "devDependencies": {
-    "@playwright/test": "^1.64.0",
-    "chai": "^6.2.2",
-    "mocha": "^12.0.3"
+    "@playwright/test": "^1.64.0"
   },
   "overrides": {
     "brace-expansion@2": "^2.1.7",
@@ -28,7 +26,7 @@
   "scripts": {
     "start": "node romam.js",
     "test": "npm run test:unit && npm run test:integration",
-    "test:unit": "mocha --ui tdd qa/tests-unit.js",
+    "test:unit": "node --test qa/tests-unit.js",
     "test:integration": "playwright test"
   },
   "keywords": [

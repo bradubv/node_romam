@@ -1,8 +1,9 @@
-var proverb = require('../lib/proverb.js');
-var expect = require('chai').expect;
+const assert = require('node:assert/strict');
+const { suite, test } = require('node:test');
+const proverb = require('../lib/proverb.js');
 
-suite('Proverb tests', function() {
-  test('getProverb() should return a proverb', function() {
-    expect(proverb.getProverb()).to.be.a('string');
+suite('Proverb tests', () => {
+  test('getProverb() should return a proverb', () => {
+    assert.equal(typeof proverb.getProverb(), 'string');
   });
 });
